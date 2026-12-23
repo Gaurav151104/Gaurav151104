@@ -1,0 +1,46 @@
+<svg width="1200" height="312" viewBox="0 0 1200 312" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+<title id="title">Gaurav Nalavade · Machine learning and software engineering · A hand pose drawn with 21 landmarks</title>
+<defs>
+<linearGradient id="bg" x2="1" y2="0"><stop stop-color="#101329"/><stop offset="1" stop-color="#222056"/></linearGradient>
+<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#ada7fc" opacity=".28"/></pattern>
+</defs>
+<rect width="1200" height="312" rx="22" fill="url(#bg)"/>
+<rect x="700" y="16" width="480" height="280" fill="url(#dots)"/>
+<g font-family="Arial, sans-serif">
+<path fill="#ffab79" d="M57 60h9v22h-9zM71 54h9v28h-9zM85 65h9v17h-9z"/>
+<text x="112" y="78" font-size="18" letter-spacing="4" font-weight="bold" fill="#ffbf97">COMPUTER SCIENCE  /  2027</text>
+<text x="52" y="174" fill="#fffaf4" font-size="76" letter-spacing="-3" font-weight="bold">Gaurav Nalavade</text>
+<text x="57" y="235" fill="#d1d2f5" font-size="27">Machine learning &amp; software engineering</text>
+</g>
+<g stroke="#8177cf" fill="none" stroke-width="2"><path d="M772 62V30h32M1065 30h32v32M1097 244v32h-32M804 276h-32v-32"/></g>
+<g fill="#9689ff" fill-opacity=".19"><polygon points="906,271 862,245 826,219 807,186 813,151 875,174 912,159 946,164 975,187"/></g>
+<path d="M906 271L912 159L862 245L875 174L946 164L906 271" fill="none" stroke="#8276da" stroke-width="1.5"/>
+<g fill="none" stroke="#beb6ff" stroke-width="4" stroke-linejoin="round"><polyline points="906,271 862,245 826,219 807,186 813,151"/>
+<polyline points="906,271 875,174 877,125 846,114 819,143"/>
+<polyline points="875,174 912,159 946,164 975,187 906,271"/>
+<polyline points="912,159 908,109 901,68 892,33"/>
+<polyline points="946,164 965,113 976,81 990,54"/>
+<polyline points="975,187 1008,157 1032,135 1052,115"/></g>
+<circle cx="816" cy="147" r="24" fill="none" stroke="#ffad77" stroke-width="2" stroke-dasharray="4 5"/>
+<circle cx="906" cy="271" r="7" fill="#ffae75" stroke="#211e49" stroke-width="2"/>
+<circle cx="862" cy="245" r="5.5" fill="#f5f2ff" stroke="#211e49" stroke-width="2"/>
+<circle cx="826" cy="219" r="5.5" fill="#f5f2ff" stroke="#211e49" stroke-width="2"/>
+<circle cx="807" cy="186" r="5.5" fill="#f5f2ff" stroke="#211e49" stroke-width="2"/>
+<circle cx="813" cy="151" r="7" fill="#ffae75" stroke="#211e49" stroke-width="2"/>
+<circle cx="875" cy="174" r="5.5" fill="#f5f2ff" stroke="#211e49" stroke-width="2"/>
+<circle cx="877" cy="125" r="5.5" fill="#f5f2ff" stroke="#211e49" stroke-width="2"/>
+<circle cx="846" cy="114" r="5.5" fill="#f5f2ff" stroke="#211e49" stroke-width="2"/>
+<circle cx="819" cy="143" r="7" fill="#ffae75" stroke="#211e49" stroke-width="2"/>
+<circle cx="912" cy="159" r="5.5" fill="#f5f2ff" stroke="#211e49" stroke-width="2"/>
+<circle cx="908" cy="109" r="5.5" fill="#f5f2ff" stroke="#211e49" stroke-width="2"/>
+<circle cx="901" cy="68" r="5.5" fill="#f5f2ff" stroke="#211e49" stroke-width="2"/>
+<circle cx="892" cy="33" r="7" fill="#ffae75" stroke="#211e49" stroke-width="2"/>
+<circle cx="946" cy="164" r="5.5" fill="#f5f2ff" stroke="#211e49" stroke-width="2"/>
+<circle cx="965" cy="113" r="5.5" fill="#f5f2ff" stroke="#211e49" stroke-width="2"/>
+<circle cx="976" cy="81" r="5.5" fill="#f5f2ff" stroke="#211e49" stroke-width="2"/>
+<circle cx="990" cy="54" r="7" fill="#ffae75" stroke="#211e49" stroke-width="2"/>
+<circle cx="975" cy="187" r="5.5" fill="#f5f2ff" stroke="#211e49" stroke-width="2"/>
+<circle cx="1008" cy="157" r="5.5" fill="#f5f2ff" stroke="#211e49" stroke-width="2"/>
+<circle cx="1032" cy="135" r="5.5" fill="#f5f2ff" stroke="#211e49" stroke-width="2"/>
+<circle cx="1052" cy="115" r="7" fill="#ffae75" stroke="#211e49" stroke-width="2"/>
+</svg>
