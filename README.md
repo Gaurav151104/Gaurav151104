@@ -3,26 +3,45 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/gauravnalavade1511/"><b>LinkedIn</b></a> &nbsp; · &nbsp;
   <a href="mailto:gauravnalavade6042@gmail.com"><b>Email</b></a> &nbsp; · &nbsp;
-  <a href="https://github.com/Gaurav151104/Portfolio"><b>Portfolio source</b></a> &nbsp; · &nbsp;
+  <a href="https://github.com/Gaurav151104/Portfolio"><b>Portfolio</b></a> &nbsp; · &nbsp;
   <a href="https://github.com/Gaurav151104?tab=repositories"><b>All repositories</b></a>
 </p>
 
-## How do you teach a computer to read a mudra?
+## Hi, I’m Gaurav Nalavade
 
-Our team won **Smart India Hackathon 2025** with **Natyam AI**, an app that recognizes hand gestures in Indian classical dance. I built the training dataset using MediaPipe to extract hand landmarks, then cleaned and normalized the coordinates and engineered features for the classifier.
+I’m a final-year computer science student at Rajarambapu Institute of Technology. I build tools that let people use AI and check the results, from comparing a sneaker edit pixel by pixel to tracing an answer back to a page in a PDF.
 
-The hand in the banner is a nod to that work. My final-year project takes me from gestures to speech. I’m exploring how verbal communication patterns can help an XGBoost model estimate cognitive risk.
+## Featured projects
 
-## Selected projects
+### [SketchForge AI](https://github.com/Gaurav151104/SketchForge-AI) · Product design
 
-| Project | What you can try | Built with |
-| :--- | :--- | :--- |
-| [**SketchForge AI**](https://github.com/Gaurav151104/SketchForge-AI) | Select the heel of a sneaker, change its finish and compare it with the original. The editor runs in the browser. | JavaScript, Canvas, Web Workers |
-| [**PDF RAG Assistant**](https://github.com/Gaurav151104/PDF-RAG-Assistant) | Ask a question across PDFs and check the cited pages behind the answer. | Python, LangChain, Chroma, Streamlit |
-| [**MLOps Pipeline**](https://github.com/Gaurav151104/MLOPS) | Follow a model from data validation through a quality check to a prediction API on EC2. | MLflow, FastAPI, Docker, GitHub Actions |
-| [**Store Rating Platform**](https://github.com/Gaurav151104/Roxiler) | Explore how permissions change for customers, store owners and administrators. | React, Express, MySQL, JWT |
+Sketch a shoe, generate a render, then select just the sole to change its colour. The editor runs in the browser. For AI generation and inpainting, the [local setup](https://github.com/Gaurav151104/SketchForge-AI/blob/integration/studio-refinements/backend/docs/REAL_AI_SETUP.md) connects to ComfyUI on your own GPU.
 
-[**More web work**](https://github.com/Gaurav151104?tab=repositories) &nbsp; · &nbsp; [CogniCare](https://github.com/Gaurav151104/CogniCare-Platform) &nbsp; · &nbsp; [CSESA committee website](https://github.com/Gaurav151104/csesa)
+In one test on a **4 GB RTX 2050**, the sneaker took **31 seconds** to render and the sole edit took **10 seconds**. We compared the images pixel by pixel. All **842,100 pixels outside the selection** stayed identical.
+
+`JavaScript` `Canvas` `Node.js` `SQLite` `ComfyUI` `ControlNet`
+
+### NeuroSense · Final-year research
+
+Can patterns in speech help flag early signs of cognitive decline? I’m exploring how speech features contribute to a model’s risk estimate and how to explain those predictions. The project is a research prototype for studying speech patterns.
+
+`Python` `BERT` `XGBoost`
+
+### [PDF RAG Assistant](https://github.com/Gaurav151104/PDF-RAG-Assistant) · Document search
+
+Upload several PDFs and ask a question across them. Each answer includes page references so you can check the supporting passages in the original documents.
+
+`Python` `LangChain` `Chroma` `Groq` `Streamlit`
+
+### [Portfolio](https://github.com/Gaurav151104/Portfolio) · Interactive website
+
+My portfolio brings together project demos, research and an interactive portrait made from points of light. The site runs without a build step, and I keep the content in [one editable file](https://github.com/Gaurav151104/Portfolio/blob/main/profile.js).
+
+`HTML` `CSS` `JavaScript`
+
+## The hand in the banner
+
+Our team won **Smart India Hackathon 2025** with **Natyam AI**, an app that recognizes hand gestures in Indian classical dance. I built the training dataset by extracting hand landmarks with MediaPipe, normalizing the coordinates and engineering features for the gesture classifier.
 
 ## Research & education
 
