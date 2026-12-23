@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/gauravnalavade1511/"><b>LinkedIn</b></a> &nbsp; · &nbsp;
   <a href="mailto:gauravnalavade6042@gmail.com"><b>Email</b></a> &nbsp; · &nbsp;
-  <a href="https://github.com/Gaurav151104/Portfolio"><b>Portfolio</b></a> &nbsp; · &nbsp;
+  <a href="https://portfolio-chi-ashen-syga796wxo.vercel.app/"><b>Portfolio</b></a> &nbsp; · &nbsp;
   <a href="https://github.com/Gaurav151104?tab=repositories"><b>All repositories</b></a>
 </p>
 
@@ -33,7 +33,7 @@ Upload several PDFs and ask a question across them. Each answer includes page re
 
 `Python` `LangChain` `Chroma` `Groq` `Streamlit`
 
-### [Portfolio](https://github.com/Gaurav151104/Portfolio) · Interactive website
+### [Portfolio](https://portfolio-chi-ashen-syga796wxo.vercel.app/) · [Source code](https://github.com/Gaurav151104/Portfolio)
 
 My portfolio brings together project demos, research and an interactive portrait made from points of light. The site runs without a build step, and I keep the content in [one editable file](https://github.com/Gaurav151104/Portfolio/blob/main/profile.js).
 
