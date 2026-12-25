@@ -9,7 +9,11 @@
 
 ## Hi, I’m Gaurav Nalavade
 
-I’m a final-year computer science student at Rajarambapu Institute of Technology. I build tools that let people use AI and check the results, from comparing a sneaker edit pixel by pixel to tracing an answer back to a page in a PDF.
+I'm a final-year computer science student at Rajarambapu Institute of Technology, building machine-learning and full-stack tools that make AI useful and its results easier to verify. My work spans browser-based product design, document search with cited answers, and speech-based research.
+
+**Highlights:** Smart India Hackathon 2025 winner · ICT4SD 2026 presenter · CSE, class of 2027
+
+**Working with:** Python · JavaScript · Node.js · BERT · XGBoost · LangChain · ComfyUI
 
 ## Featured projects
 
